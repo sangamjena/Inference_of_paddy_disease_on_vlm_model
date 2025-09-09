@@ -1,0 +1,9 @@
+Input Image: /home/user/SANGAM/100107.jpg
+Prompt: USER: <image>
+What type of disease shown in this image? give the answer to the point ASSISTANT:
+Model Response: USER: 
+What type of disease shown in this image? give the answer to the point ASSISTANT: The image shows a plant with a condition that appears to be a type of disease or damage. However, without more context or a closer examination, it's difficult to determine the exact nature of the condition. It could be a fungal infection, a bacterial disease, or some other form of damage caused by pests or environmental factors.
+
+The affected plant has yellowed leaves and what appears to be lesions or discoloration on the stems and leaves. This could be indicative of a variety of issues, such as a nutrient deficiency, a water stress, or a pathogenic infection.
+
+To accurately diagnose the condition, a closer examination of the plant, possibly by a plant pathologist or a horticulturalist, would be necessary. They could provide a more precise identification and recommendations for treatment or management.

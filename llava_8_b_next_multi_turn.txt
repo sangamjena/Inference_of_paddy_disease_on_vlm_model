@@ -1,0 +1,37 @@
+Predictions saved to predictions.csv
+Setting `pad_token_id` to `eos_token_id`:128009 for open-end generation.
+Input Image: /home/user/SANGAM/100107.jpg
+Prompt: <|start_header_id|>user<|end_header_id|>
+
+<image>
+Look at the image carefully and answer the following questions step by step:
+
+    1. What type of crop is shown in the image?
+    2. Is the crop affected by any disease? (Yes/No)
+    3. If affected, what is the exact name of the disease?
+    4. What are the visible symptoms seen in the image? (List them clearly)
+    5. What are the possible solutions or treatments to control or manage this disease? (Practical and concise)<|eot_id|><|start_header_id|>assistant<|end_header_id|>
+
+
+Model Response: user
+
+
+Look at the image carefully and answer the following questions step by step:
+
+    1. What type of crop is shown in the image?
+    2. Is the crop affected by any disease? (Yes/No)
+    3. If affected, what is the exact name of the disease?
+    4. What are the visible symptoms seen in the image? (List them clearly)
+    5. What are the possible solutions or treatments to control or manage this disease? (Practical and concise)assistant
+
+
+1. The image shows a crop of rice plants.
+2. Yes, the crop appears to be affected by a disease.
+3. The exact name of the disease is not clear from the image, but it is likely a fungal or bacterial infection affecting the rice plants.
+4. Visible symptoms include discoloration, browning, and wilting of the leaves and stalks, which are indicative of a disease affecting the plant's health.
+5. Possible solutions or treatments to control or manage this disease include:
+   - Removing infected plants to prevent the spread of the disease.
+   - Applying fungicides or bactericides to the affected plants.
+   - Improving drainage and soil quality to reduce the risk of disease.
+   - Practicing crop rotation to break the life cycle of the pathogen.
+   - Using resistant varieties of rice plants if available.

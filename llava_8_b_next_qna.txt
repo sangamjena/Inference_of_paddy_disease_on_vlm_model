@@ -1,0 +1,14 @@
+Input Image: /home/user/SANGAM/100107.jpg
+Prompt: <|start_header_id|>user<|end_header_id|>
+
+<image>
+What type of disease shown in this image? give the answer to the point<|eot_id|><|start_header_id|>assistant<|end_header_id|>
+
+
+Model Response: user
+
+
+What type of disease shown in this image? give the answer to the pointassistant
+
+
+The image shows a plant with a disease that is affecting its leaves. The symptoms include yellowing and browning of the leaves, which could be indicative of a fungal, bacterial, or viral disease. The specific disease is not identifiable from this image alone, as there are many possible causes for such symptoms. To accurately diagnose the disease, a closer examination of the plant, its environment, and a laboratory test might be necessary.

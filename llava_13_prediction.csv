@@ -1,0 +1,201 @@
+image_path,ground_truth,pred_text,pred_label,correct
+/home/user/SANGAM/paddy_disease/bacterial leaf blight/109460.jpg,bacterial leaf blight,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Normal",normal,False
+/home/user/SANGAM/paddy_disease/bacterial leaf blight/107254.jpg,bacterial leaf blight,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Normal",normal,False
+/home/user/SANGAM/paddy_disease/bacterial leaf blight/108415.jpg,bacterial leaf blight,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Dead heart",dead heart,False
+/home/user/SANGAM/paddy_disease/bacterial leaf blight/103357.jpg,bacterial leaf blight,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Normal",normal,False
+/home/user/SANGAM/paddy_disease/bacterial leaf blight/108199.jpg,bacterial leaf blight,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Normal",normal,False
+/home/user/SANGAM/paddy_disease/bacterial leaf blight/107592.jpg,bacterial leaf blight,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Normal",normal,False
+/home/user/SANGAM/paddy_disease/bacterial leaf blight/110079.jpg,bacterial leaf blight,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Normal",normal,False
+/home/user/SANGAM/paddy_disease/bacterial leaf blight/107036.jpg,bacterial leaf blight,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Normal",normal,False
+/home/user/SANGAM/paddy_disease/bacterial leaf blight/102106.jpg,bacterial leaf blight,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Normal",normal,False
+/home/user/SANGAM/paddy_disease/bacterial leaf blight/101798.jpg,bacterial leaf blight,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Brown spot",brown spot,False
+/home/user/SANGAM/paddy_disease/bacterial leaf streak/105201.jpg,bacterial leaf streak,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Normal",normal,False
+/home/user/SANGAM/paddy_disease/bacterial leaf streak/102822.jpg,bacterial leaf streak,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Normal",normal,False
+/home/user/SANGAM/paddy_disease/bacterial leaf streak/108019.jpg,bacterial leaf streak,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Normal",normal,False
+/home/user/SANGAM/paddy_disease/bacterial leaf streak/103054.jpg,bacterial leaf streak,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Brown spot",brown spot,False
+/home/user/SANGAM/paddy_disease/bacterial leaf streak/108577.jpg,bacterial leaf streak,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Normal",normal,False
+/home/user/SANGAM/paddy_disease/bacterial leaf streak/102088.jpg,bacterial leaf streak,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Dead heart",dead heart,False
+/home/user/SANGAM/paddy_disease/bacterial leaf streak/103273.jpg,bacterial leaf streak,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Brown spot",brown spot,False
+/home/user/SANGAM/paddy_disease/bacterial leaf streak/108861.jpg,bacterial leaf streak,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Normal",normal,False
+/home/user/SANGAM/paddy_disease/bacterial leaf streak/105591.jpg,bacterial leaf streak,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Normal",normal,False
+/home/user/SANGAM/paddy_disease/bacterial leaf streak/105069.jpg,bacterial leaf streak,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Brown spot",brown spot,False
+/home/user/SANGAM/paddy_disease/bacterial panicle blight/110185.jpg,bacterial panicle blight,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Normal",normal,False
+/home/user/SANGAM/paddy_disease/bacterial panicle blight/108548.jpg,bacterial panicle blight,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Dead heart",dead heart,False
+/home/user/SANGAM/paddy_disease/bacterial panicle blight/108706.jpg,bacterial panicle blight,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Normal",normal,False
+/home/user/SANGAM/paddy_disease/bacterial panicle blight/104029.jpg,bacterial panicle blight,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Normal",normal,False
+/home/user/SANGAM/paddy_disease/bacterial panicle blight/101629.jpg,bacterial panicle blight,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Dead heart",dead heart,False
+/home/user/SANGAM/paddy_disease/bacterial panicle blight/106743.jpg,bacterial panicle blight,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Normal",normal,False
+/home/user/SANGAM/paddy_disease/bacterial panicle blight/108172.jpg,bacterial panicle blight,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Normal",normal,False
+/home/user/SANGAM/paddy_disease/bacterial panicle blight/109434.jpg,bacterial panicle blight,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Brown spot",brown spot,False
+/home/user/SANGAM/paddy_disease/bacterial panicle blight/100314.jpg,bacterial panicle blight,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Normal",normal,False
+/home/user/SANGAM/paddy_disease/bacterial panicle blight/101592.jpg,bacterial panicle blight,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Normal",normal,False
+/home/user/SANGAM/paddy_disease/blast/106928.jpg,blast,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Brown spot",brown spot,False
+/home/user/SANGAM/paddy_disease/blast/107728.jpg,blast,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Dead heart",dead heart,False
+/home/user/SANGAM/paddy_disease/blast/103758.jpg,blast,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Normal",normal,False
+/home/user/SANGAM/paddy_disease/blast/102474.jpg,blast,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Dead heart",dead heart,False
+/home/user/SANGAM/paddy_disease/blast/108538.jpg,blast,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Normal",normal,False
+/home/user/SANGAM/paddy_disease/blast/103440.jpg,blast,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Dead heart",dead heart,False
+/home/user/SANGAM/paddy_disease/blast/100121.jpg,blast,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Normal",normal,False
+/home/user/SANGAM/paddy_disease/blast/100348.jpg,blast,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Normal",normal,False
+/home/user/SANGAM/paddy_disease/blast/106357.jpg,blast,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Dead heart",dead heart,False
+/home/user/SANGAM/paddy_disease/blast/100219.jpg,blast,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Normal",normal,False
+/home/user/SANGAM/paddy_disease/brown spot/106343.jpg,brown spot,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Normal",normal,False
+/home/user/SANGAM/paddy_disease/brown spot/106948.jpg,brown spot,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Normal",normal,False
+/home/user/SANGAM/paddy_disease/brown spot/100897.jpg,brown spot,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Brown spot",brown spot,True
+/home/user/SANGAM/paddy_disease/brown spot/103577.jpg,brown spot,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Brown spot",brown spot,True
+/home/user/SANGAM/paddy_disease/brown spot/105427.jpg,brown spot,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Brown spot",brown spot,True
+/home/user/SANGAM/paddy_disease/brown spot/103152.jpg,brown spot,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Normal",normal,False
+/home/user/SANGAM/paddy_disease/brown spot/101224.jpg,brown spot,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Dead heart",dead heart,False
+/home/user/SANGAM/paddy_disease/brown spot/110211.jpg,brown spot,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Dead heart",dead heart,False
+/home/user/SANGAM/paddy_disease/brown spot/108564.jpg,brown spot,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Brown spot",brown spot,True
+/home/user/SANGAM/paddy_disease/brown spot/104984.jpg,brown spot,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Normal",normal,False
+/home/user/SANGAM/paddy_disease/dead heart/103697.jpg,dead heart,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Dead heart",dead heart,True
+/home/user/SANGAM/paddy_disease/dead heart/108600.jpg,dead heart,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Dead heart",dead heart,True
+/home/user/SANGAM/paddy_disease/dead heart/109720.jpg,dead heart,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Normal",normal,False
+/home/user/SANGAM/paddy_disease/dead heart/107656.jpg,dead heart,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Dead heart",dead heart,True
+/home/user/SANGAM/paddy_disease/dead heart/104615.jpg,dead heart,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Normal",normal,False
+/home/user/SANGAM/paddy_disease/dead heart/106365.jpg,dead heart,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Dead heart",dead heart,True
+/home/user/SANGAM/paddy_disease/dead heart/103007.jpg,dead heart,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Normal",normal,False
+/home/user/SANGAM/paddy_disease/dead heart/107579.jpg,dead heart,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Normal",normal,False
+/home/user/SANGAM/paddy_disease/dead heart/105476.jpg,dead heart,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Dead heart",dead heart,True
+/home/user/SANGAM/paddy_disease/dead heart/107117.jpg,dead heart,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Normal",normal,False
+/home/user/SANGAM/paddy_disease/downy mildew/102551.jpg,downy mildew,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Normal",normal,False
+/home/user/SANGAM/paddy_disease/downy mildew/110212.jpg,downy mildew,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Dead heart",dead heart,False
+/home/user/SANGAM/paddy_disease/downy mildew/106406.jpg,downy mildew,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Normal",normal,False
+/home/user/SANGAM/paddy_disease/downy mildew/100263.jpg,downy mildew,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Normal",normal,False
+/home/user/SANGAM/paddy_disease/downy mildew/104098.jpg,downy mildew,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Brown spot",brown spot,False
+/home/user/SANGAM/paddy_disease/downy mildew/107523.jpg,downy mildew,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Normal",normal,False
+/home/user/SANGAM/paddy_disease/downy mildew/104270.jpg,downy mildew,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Normal",normal,False
+/home/user/SANGAM/paddy_disease/downy mildew/107310.jpg,downy mildew,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Dead heart",dead heart,False
+/home/user/SANGAM/paddy_disease/downy mildew/102285.jpg,downy mildew,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Normal",normal,False
+/home/user/SANGAM/paddy_disease/downy mildew/105520.jpg,downy mildew,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Normal",normal,False
+/home/user/SANGAM/paddy_disease/hispa/100914.jpg,hispa,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Normal",normal,False
+/home/user/SANGAM/paddy_disease/hispa/106358.jpg,hispa,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Normal",normal,False
+/home/user/SANGAM/paddy_disease/hispa/106195.jpg,hispa,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Normal",normal,False
+/home/user/SANGAM/paddy_disease/hispa/108866.jpg,hispa,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Normal",normal,False
+/home/user/SANGAM/paddy_disease/hispa/108684.jpg,hispa,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Normal",normal,False
+/home/user/SANGAM/paddy_disease/hispa/109935.jpg,hispa,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Normal",normal,False
+/home/user/SANGAM/paddy_disease/hispa/103414.jpg,hispa,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Normal",normal,False
+/home/user/SANGAM/paddy_disease/hispa/108854.jpg,hispa,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Normal",normal,False
+/home/user/SANGAM/paddy_disease/hispa/105190.jpg,hispa,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Normal",normal,False
+/home/user/SANGAM/paddy_disease/hispa/109223.jpg,hispa,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Normal",normal,False
+/home/user/SANGAM/paddy_disease/normal/108586.jpg,normal,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Normal",normal,True
+/home/user/SANGAM/paddy_disease/normal/105092.jpg,normal,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Normal",normal,True
+/home/user/SANGAM/paddy_disease/normal/103372.jpg,normal,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Normal",normal,True
+/home/user/SANGAM/paddy_disease/normal/103172.jpg,normal,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Normal",normal,True
+/home/user/SANGAM/paddy_disease/normal/110275.jpg,normal,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Normal",normal,True
+/home/user/SANGAM/paddy_disease/normal/102930.jpg,normal,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Normal",normal,True
+/home/user/SANGAM/paddy_disease/normal/104395.jpg,normal,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Normal",normal,True
+/home/user/SANGAM/paddy_disease/normal/100777.jpg,normal,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Normal",normal,True
+/home/user/SANGAM/paddy_disease/normal/101681.jpg,normal,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Normal",normal,True
+/home/user/SANGAM/paddy_disease/normal/108913.jpg,normal,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Normal",normal,True
+/home/user/SANGAM/paddy_disease/tungro/101764.jpg,tungro,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Dead heart",dead heart,False
+/home/user/SANGAM/paddy_disease/tungro/104763.jpg,tungro,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Normal",normal,False
+/home/user/SANGAM/paddy_disease/tungro/104424.jpg,tungro,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Normal",normal,False
+/home/user/SANGAM/paddy_disease/tungro/101429.jpg,tungro,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Normal",normal,False
+/home/user/SANGAM/paddy_disease/tungro/100905.jpg,tungro,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Normal",normal,False
+/home/user/SANGAM/paddy_disease/tungro/109384.jpg,tungro,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Normal",normal,False
+/home/user/SANGAM/paddy_disease/tungro/100607.jpg,tungro,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Dead heart",dead heart,False
+/home/user/SANGAM/paddy_disease/tungro/102790.jpg,tungro,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Normal",normal,False
+/home/user/SANGAM/paddy_disease/tungro/105654.jpg,tungro,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Normal",normal,False
+/home/user/SANGAM/paddy_disease/tungro/106438.jpg,tungro,"USER: 
+Which disease is shown? Choose exactly one label from: bacterial leaf blight, bacterial leaf streak, bacterial panicle blight, blast, brown spot, dead heart, downy mildew, hispa, normal, tungro. Answer only with the label. ASSISTANT: Normal",normal,False
