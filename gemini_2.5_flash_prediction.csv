@@ -1,0 +1,100 @@
+image_path,ground_truth,prediction,correct
+/content/paddy_disease/paddy_disease/hispa/102966.jpg,hispa,normal,FALSE
+/content/paddy_disease/paddy_disease/hispa/104940.jpg,hispa,hispa,TRUE
+/content/paddy_disease/paddy_disease/hispa/103605.jpg,hispa,normal,FALSE
+/content/paddy_disease/paddy_disease/hispa/102497.jpg,hispa,bacterial leaf blight,FALSE
+/content/paddy_disease/paddy_disease/hispa/110119.jpg,hispa,hispa,TRUE
+/content/paddy_disease/paddy_disease/hispa/101828.jpg,hispa,hispa,TRUE
+/content/paddy_disease/paddy_disease/hispa/106358.jpg,hispa,hispa,TRUE
+/content/paddy_disease/paddy_disease/hispa/105959.jpg,hispa,hispa,TRUE
+/content/paddy_disease/paddy_disease/hispa/103242.jpg,hispa,normal,FALSE
+/content/paddy_disease/paddy_disease/hispa/103648.jpg,hispa,hispa,TRUE
+/content/paddy_disease/paddy_disease/downy_mildew/104856.jpg,downy mildew,normal,FALSE
+/content/paddy_disease/paddy_disease/downy_mildew/106305.jpg,downy mildew,brown spot,FALSE
+/content/paddy_disease/paddy_disease/downy_mildew/100992.jpg,downy mildew,normal,FALSE
+/content/paddy_disease/paddy_disease/downy_mildew/105208.jpg,downy mildew,brown spot,FALSE
+/content/paddy_disease/paddy_disease/downy_mildew/103312.jpg,downy mildew,brown spot,FALSE
+/content/paddy_disease/paddy_disease/downy_mildew/107523.jpg,downy mildew,brown spot,FALSE
+/content/paddy_disease/paddy_disease/downy_mildew/100411.jpg,downy mildew,brown spot,FALSE
+/content/paddy_disease/paddy_disease/downy_mildew/100218.jpg,downy mildew,hispa,FALSE
+/content/paddy_disease/paddy_disease/downy_mildew/100262.jpg,downy mildew,normal,FALSE
+/content/paddy_disease/paddy_disease/downy_mildew/102625.jpg,downy mildew,bacterial leaf streak,FALSE
+/content/paddy_disease/paddy_disease/blast/100554.jpg,blast,brown spot,FALSE
+/content/paddy_disease/paddy_disease/blast/107858.jpg,blast,brown spot,FALSE
+/content/paddy_disease/paddy_disease/blast/106708.jpg,blast,brown spot,FALSE
+/content/paddy_disease/paddy_disease/blast/109685.jpg,blast,bacterial leaf streak,FALSE
+/content/paddy_disease/paddy_disease/blast/100472.jpg,blast,bacterial leaf streak,FALSE
+/content/paddy_disease/paddy_disease/blast/104666.jpg,blast,brown spot,FALSE
+/content/paddy_disease/paddy_disease/blast/108380.jpg,blast,brown spot,FALSE
+/content/paddy_disease/paddy_disease/blast/106134.jpg,blast,brown spot,FALSE
+/content/paddy_disease/paddy_disease/blast/101274.jpg,blast,brown spot,FALSE
+/content/paddy_disease/paddy_disease/blast/108595.jpg,blast,normal,FALSE
+/content/paddy_disease/paddy_disease/dead_heart/100570.jpg,dead heart,blast,FALSE
+/content/paddy_disease/paddy_disease/dead_heart/103705.jpg,dead heart,blast,FALSE
+/content/paddy_disease/paddy_disease/dead_heart/109745.jpg,dead heart,blast,FALSE
+/content/paddy_disease/paddy_disease/dead_heart/102131.jpg,dead heart,blast,FALSE
+/content/paddy_disease/paddy_disease/dead_heart/103007.jpg,dead heart,bacterial panicle blight,FALSE
+/content/paddy_disease/paddy_disease/dead_heart/105121.jpg,dead heart,blast,FALSE
+/content/paddy_disease/paddy_disease/dead_heart/101324.jpg,dead heart,normal,FALSE
+/content/paddy_disease/paddy_disease/dead_heart/106783.jpg,dead heart,normal,FALSE
+/content/paddy_disease/paddy_disease/dead_heart/109898.jpg,dead heart,normal,FALSE
+/content/paddy_disease/paddy_disease/dead_heart/109561.jpg,dead heart,blast,FALSE
+/content/paddy_disease/paddy_disease/tungro/110182.jpg,tungro,tungro,TRUE
+/content/paddy_disease/paddy_disease/tungro/109723.jpg,tungro,bacterial leaf streak,FALSE
+/content/paddy_disease/paddy_disease/tungro/109711.jpg,tungro,normal,FALSE
+/content/paddy_disease/paddy_disease/tungro/106579.jpg,tungro,tungro,TRUE
+/content/paddy_disease/paddy_disease/tungro/103442.jpg,tungro,normal,FALSE
+/content/paddy_disease/paddy_disease/tungro/101733.jpg,tungro,normal,FALSE
+/content/paddy_disease/paddy_disease/tungro/102585.jpg,tungro,tungro,TRUE
+/content/paddy_disease/paddy_disease/tungro/107862.jpg,tungro,bacterial leaf blight,FALSE
+/content/paddy_disease/paddy_disease/tungro/102678.jpg,tungro,bacterial leaf streak,FALSE
+/content/paddy_disease/paddy_disease/tungro/102633.jpg,tungro,tungro,TRUE
+/content/paddy_disease/paddy_disease/bacterial_panicle_blight/101303.jpg,bacterial panicle blight,normal,FALSE
+/content/paddy_disease/paddy_disease/bacterial_panicle_blight/107358.jpg,bacterial panicle blight,bacterial panicle blight,TRUE
+/content/paddy_disease/paddy_disease/bacterial_panicle_blight/100750.jpg,bacterial panicle blight,normal,FALSE
+/content/paddy_disease/paddy_disease/bacterial_panicle_blight/104127.jpg,bacterial panicle blight,bacterial panicle blight,TRUE
+/content/paddy_disease/paddy_disease/bacterial_panicle_blight/101957.jpg,bacterial panicle blight,bacterial panicle blight,TRUE
+/content/paddy_disease/paddy_disease/bacterial_panicle_blight/100414.jpg,bacterial panicle blight,normal,FALSE
+/content/paddy_disease/paddy_disease/bacterial_panicle_blight/109168.jpg,bacterial panicle blight,bacterial panicle blight,TRUE
+/content/paddy_disease/paddy_disease/bacterial_panicle_blight/101732.jpg,bacterial panicle blight,brown spot,FALSE
+/content/paddy_disease/paddy_disease/bacterial_panicle_blight/105746.jpg,bacterial panicle blight,brown spot,FALSE
+/content/paddy_disease/paddy_disease/bacterial_panicle_blight/107648.jpg,bacterial panicle blight,blast,FALSE
+/content/paddy_disease/paddy_disease/bacterial_leaf_streak/101709.jpg,bacterial leaf streak,brown spot,FALSE
+/content/paddy_disease/paddy_disease/bacterial_leaf_streak/100327.jpg,bacterial leaf streak,brown spot,FALSE
+/content/paddy_disease/paddy_disease/bacterial_leaf_streak/103308.jpg,bacterial leaf streak,blast,FALSE
+/content/paddy_disease/paddy_disease/bacterial_leaf_streak/106529.jpg,bacterial leaf streak,bacterial leaf streak,TRUE
+/content/paddy_disease/paddy_disease/bacterial_leaf_streak/102429.jpg,bacterial leaf streak,bacterial leaf streak,TRUE
+/content/paddy_disease/paddy_disease/bacterial_leaf_streak/105297.jpg,bacterial leaf streak,brown spot,FALSE
+/content/paddy_disease/paddy_disease/bacterial_leaf_streak/100964.jpg,bacterial leaf streak,bacterial leaf streak,TRUE
+/content/paddy_disease/paddy_disease/bacterial_leaf_streak/100676.jpg,bacterial leaf streak,brown spot,FALSE
+/content/paddy_disease/paddy_disease/bacterial_leaf_streak/100081.jpg,bacterial leaf streak,brown spot,FALSE
+/content/paddy_disease/paddy_disease/bacterial_leaf_streak/101388.jpg,bacterial leaf streak,bacterial leaf streak,TRUE
+/content/paddy_disease/paddy_disease/normal/106328.jpg,normal,normal,TRUE
+/content/paddy_disease/paddy_disease/normal/109301.jpg,normal,normal,TRUE
+/content/paddy_disease/paddy_disease/normal/101489.jpg,normal,normal,TRUE
+/content/paddy_disease/paddy_disease/normal/106701.jpg,normal,normal,TRUE
+/content/paddy_disease/paddy_disease/normal/108788.jpg,normal,normal,TRUE
+/content/paddy_disease/paddy_disease/normal/109355.jpg,normal,normal,TRUE
+/content/paddy_disease/paddy_disease/normal/108444.jpg,normal,normal,TRUE
+/content/paddy_disease/paddy_disease/normal/109151.jpg,normal,normal,TRUE
+/content/paddy_disease/paddy_disease/normal/108662.jpg,normal,normal,TRUE
+/content/paddy_disease/paddy_disease/brown_spot/106482.jpg,brown spot,brown spot,TRUE
+/content/paddy_disease/paddy_disease/brown_spot/109405.jpg,brown spot,brown spot,TRUE
+/content/paddy_disease/paddy_disease/brown_spot/104876.jpg,brown spot,brown spot,TRUE
+/content/paddy_disease/paddy_disease/brown_spot/102731.jpg,brown spot,brown spot,TRUE
+/content/paddy_disease/paddy_disease/brown_spot/101484.jpg,brown spot,normal,FALSE
+/content/paddy_disease/paddy_disease/brown_spot/102859.jpg,brown spot,brown spot,TRUE
+/content/paddy_disease/paddy_disease/brown_spot/106655.jpg,brown spot,brown spot,TRUE
+/content/paddy_disease/paddy_disease/brown_spot/100863.jpg,brown spot,brown spot,TRUE
+/content/paddy_disease/paddy_disease/brown_spot/104243.jpg,brown spot,brown spot,TRUE
+/content/paddy_disease/paddy_disease/brown_spot/104033.jpg,brown spot,brown spot,TRUE
+/content/paddy_disease/paddy_disease/bacterial_leaf_blight/105255.jpg,bacterial leaf blight,normal,FALSE
+/content/paddy_disease/paddy_disease/bacterial_leaf_blight/103447.jpg,bacterial leaf blight,normal,FALSE
+/content/paddy_disease/paddy_disease/bacterial_leaf_blight/107326.jpg,bacterial leaf blight,normal,FALSE
+/content/paddy_disease/paddy_disease/bacterial_leaf_blight/102639.jpg,bacterial leaf blight,blast,FALSE
+/content/paddy_disease/paddy_disease/bacterial_leaf_blight/104697.jpg,bacterial leaf blight,bacterial leaf streak,FALSE
+/content/paddy_disease/paddy_disease/bacterial_leaf_blight/107466.jpg,bacterial leaf blight,bacterial leaf streak,FALSE
+/content/paddy_disease/paddy_disease/bacterial_leaf_blight/103051.jpg,bacterial leaf blight,brown spot,FALSE
+/content/paddy_disease/paddy_disease/bacterial_leaf_blight/106615.jpg,bacterial leaf blight,normal,FALSE
+/content/paddy_disease/paddy_disease/bacterial_leaf_blight/106413.jpg,bacterial leaf blight,normal,FALSE
+/content/paddy_disease/paddy_disease/bacterial_leaf_blight/101544.jpg,bacterial leaf blight,normal,FALSE
